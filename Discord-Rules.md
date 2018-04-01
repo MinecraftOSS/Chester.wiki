@@ -11,7 +11,6 @@
 | FactionsUUID | [GitHub](https://github.com/drtshock/Factions) | [Spigot](https://www.spigotmc.org/resources/factionsuuid.1035/)
 | SkinsRestorer | [GitHub](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro) / [Dev GitHub](https://github.com/DoNotSpamPls/SkinsRestorerX/) | [Spigot](https://www.spigotmc.org/resources/skinsrestorer.2124/)
 | PlayerVaultsX | [GitHub](https://github.com/drtshock/PlayerVaults) |[Spigot](https://www.spigotmc.org/resources/playervaultsx.51204/)
-| Forums.gg | N/A | [Website](https://forums.gg)
 | ObsidianDestroyer | [GitHub](https://github.com/drtshock/ObsidianDestroyer) | [Spigot](https://www.spigotmc.org/resources/obsidiandestroyer.1625/)
 | Potato | [GitHub](https://github.com/drtshock/Potato) | N/A
 | SafeTrade | [GitHub](https://github.com/BtoBastian/SafeTrade) | [Spigot](https://www.spigotmc.org/resources/safetrade.13885/) |
