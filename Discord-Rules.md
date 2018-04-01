@@ -19,22 +19,20 @@
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#4071 a message.
-- [x] Preferrably open source (although we can make exceptions). Can be behind a paywall like FactionsUUID.
-- [x] Non-trivial project
+- [x] Open source. Can be behind a paywall like FactionsUUID.
+- [x] Non-trivial project.
 - [x] Has a fair amount of active users/plugin downloads/repository forks/etc.
 
 #### Benefits of having your project here:
-* Part of an active community of OSS developers and users! We grew to 100 users in less than a week and already have almost 700 users.
+* Part of an active community of OSS developers and users! We grew to 100 users in less than a week and already have over 700 users.
 * A `Project Lead` role that makes you stand out and can give contributor to others!
 * Other OSS developers close by that you can harass to help with your project <3
 
 ## Roles
 | Role        | Criteria  |
 | ------------- | ------------- |
-| Developer | Developer on 1 or more of the above-mentioned projects. |
-| Moderator | Non contributors that moderate the Discord server. |
-| Contributor | Has made 3 commits or 1 larger commit to any project. |
-| Verified | A known person in the Minecraft community. |
-| Hero | $10/month on patreon |
-| Diamond | $5/month on patreon |
-| Grass | $1/month on patreon |
+| Project Lead | Leader on one of our projects |
+| Moderator | Non contributors that moderate the Discord server |
+| Contributor | Has made substantial contributions to 1 or more project |
+| Verified | A known person in the Minecraft community |
+| Patreon | EssentialsX Patreon subscriber <3 |
