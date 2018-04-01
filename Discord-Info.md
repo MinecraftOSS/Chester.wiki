@@ -14,7 +14,7 @@
 | ObsidianDestroyer | [GitHub](https://github.com/drtshock/ObsidianDestroyer) | [Spigot](https://www.spigotmc.org/resources/obsidiandestroyer.1625/)
 | Potato | [GitHub](https://github.com/drtshock/Potato) | N/A
 | SafeTrade | [GitHub](https://github.com/BtoBastian/SafeTrade) | [Spigot](https://www.spigotmc.org/resources/safetrade.13885/) |
-
+| NuVotifier | [GitHub](https://github.com/parallelblock/NuVotifier) | [Spigot](https://www.spigotmc.org/resources/nuvotifier.13449/)
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#4071 a message.
