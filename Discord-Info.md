@@ -9,12 +9,10 @@
 | ------------- | ------------- | ----- |
 | EssentialsX | [GitHub](https://github.com/EssentialsX/Essentials) | [Spigot](https://www.spigotmc.org/resources/essentialsx.9089/)
 | FactionsUUID | [GitHub](https://github.com/drtshock/Factions) | [Spigot](https://www.spigotmc.org/resources/factionsuuid.1035/)
-| SkinsRestorer | [GitHub](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro) / [Dev GitHub](https://github.com/DoNotSpamPls/SkinsRestorerX/) | [Spigot](https://www.spigotmc.org/resources/skinsrestorer.2124/)
 | PlayerVaultsX | [GitHub](https://github.com/drtshock/PlayerVaults) |[Spigot](https://www.spigotmc.org/resources/playervaultsx.51204/)
+| NuVotifier | [GitHub](https://github.com/parallelblock/NuVotifier) | [Spigot](https://www.spigotmc.org/resources/nuvotifier.13449/)
 | ObsidianDestroyer | [GitHub](https://github.com/drtshock/ObsidianDestroyer) | [Spigot](https://www.spigotmc.org/resources/obsidiandestroyer.1625/)
 | Potato | [GitHub](https://github.com/drtshock/Potato) | N/A
-| SafeTrade | [GitHub](https://github.com/BtoBastian/SafeTrade) | [Spigot](https://www.spigotmc.org/resources/safetrade.13885/) |
-| NuVotifier | [GitHub](https://github.com/parallelblock/NuVotifier) | [Spigot](https://www.spigotmc.org/resources/nuvotifier.13449/)
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#4071 a message.
