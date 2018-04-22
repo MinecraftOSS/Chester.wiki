@@ -1,5 +1,8 @@
 ## Implemented commands:
 
+#### `!mojang`
+Shows the status of Minecraft/Mojang services
+
 #### `!bstats <plugin name>`
 Shows data for a specified plugin on [bStats](https://bstats.org)
 
