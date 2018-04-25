@@ -1,8 +1,10 @@
 ## Rules
-1. Don't be a dick
+1. Use common sense before you do anything! (aka don't be a dick)
 2. Don't spam
 3. Don't advertise (Discord, Minecraft server, premium plugins, etc.)
 4. Use plugin channels for support
+
+* This is more of a guideline, but please don't tag/DM anyone about your issue, just post it in the correct support channel and someone will assist you when they can!
 
 ## Projects available on our server
 | Project | Source Code | Releases |
