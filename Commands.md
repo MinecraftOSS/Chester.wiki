@@ -15,10 +15,10 @@ Kicks the mentioned user with the specified reason.
 #### `!prune <2-100>`
 Prunes a specified amount of messages.
 
-## Commands in development:
-
 #### `!github <username|repository> [issue #]`
 Shows data for the specified username or GitHub repository. Has shortcuts for MOSS projects.
+
+## Commands in development:
 
 #### `!tag <list|set>`
 Lists or sets tags for the server the command is ran in.
