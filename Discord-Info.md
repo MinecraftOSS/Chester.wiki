@@ -15,6 +15,7 @@
 | NuVotifier | [GitHub](https://github.com/parallelblock/NuVotifier) | [Spigot](https://www.spigotmc.org/resources/nuvotifier.13449/)
 | ObsidianDestroyer | [GitHub](https://github.com/drtshock/ObsidianDestroyer) | [Spigot](https://www.spigotmc.org/resources/obsidiandestroyer.1625/)
 | Potato | [GitHub](https://github.com/drtshock/Potato) | N/A
+| eZProtector | [GitHub](https://github.com/DoNotSpamPls/eZProtector) | [Spigot](https://www.spigotmc.org/resources/ezprotector.12663/)
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#4071 a message.
