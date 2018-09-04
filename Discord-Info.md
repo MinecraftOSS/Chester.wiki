@@ -16,6 +16,7 @@
 | ObsidianDestroyer | [GitHub](https://github.com/drtshock/ObsidianDestroyer) | [Spigot](https://www.spigotmc.org/resources/obsidiandestroyer.1625/)
 | Potato | [GitHub](https://github.com/drtshock/Potato) | N/A
 | eZProtector | [GitHub](https://github.com/DoNotSpamPls/eZProtector) | [Spigot](https://www.spigotmc.org/resources/ezprotector.12663/)
+| Modern LWC | [GitHub](https://github.com/Tsuser1/Modern-LWC) | [Spigot](https://www.spigotmc.org/resources/modern-lwc-continuation-of-lwc.2162/)
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#4071 a message.
