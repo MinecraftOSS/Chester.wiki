@@ -25,7 +25,7 @@ If your project meets the following criteria, send Trent#4071 a message.
 - [x] Has a fair amount of active users/plugin downloads/repository forks/etc.
 
 #### Benefits of having your project here:
-* Part of an active community of OSS developers and users! We grew to 100 users in less than a week and already have over 2000 users.
+* Part of an active community of OSS developers and users! We grew to 100 users in less than a week and currently have over 2000 users.
 * A `Project Lead` role that makes you stand out and can give contributor to others!
 * Other OSS developers close by that you can harass to help with your project <3
 
