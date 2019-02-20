@@ -17,6 +17,7 @@
 | Potato | [GitHub](https://github.com/drtshock/Potato) | N/A
 | eZProtector | [GitHub](https://github.com/DoNotSpamPls/eZProtector) | [Spigot](https://www.spigotmc.org/resources/ezprotector.12663/)
 | Modern LWC | [GitHub](https://github.com/Tsuser1/Modern-LWC) | [Spigot](https://www.spigotmc.org/resources/modern-lwc-continuation-of-lwc.2162/)
+| Guilds | [GitHub](https://github.com/darbyjack/Guilds-Plugin) | [Spigot](https://www.spigotmc.org/resources/guilds-v3-guilds-reborn-is-live.48920/)
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#4071 a message.
@@ -25,7 +26,7 @@ If your project meets the following criteria, send Trent#4071 a message.
 - [x] Has a fair amount of active users/plugin downloads/repository forks/etc.
 
 #### Benefits of having your project here:
-* Part of an active community of OSS developers and users! We grew to 100 users in less than a week and currently have over 2000 users.
+* Part of an active community of OSS developers and users! We grew to 100 users in less than a week and currently have over 2100 users.
 * A `Project Lead` role that makes you stand out and can give contributor to others!
 * Other OSS developers close by that you can harass to help with your project <3
 
