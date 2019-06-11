@@ -12,7 +12,7 @@
 | EssentialsX | EssentialsX Team | [GitHub](https://github.com/EssentialsX/Essentials) | [Spigot](https://www.spigotmc.org/resources/essentialsx.9089/)
 | FactionsUUID | drtshock | [GitHub](https://github.com/drtshock/Factions) | [Spigot](https://www.spigotmc.org/resources/factionsuuid.1035/)
 | PlayerVaultsX | drtshock | [GitHub](https://github.com/drtshock/PlayerVaults) |[Spigot](https://www.spigotmc.org/resources/playervaultsx.51204/)
-| NuVotifier | NuVotifier Team | [GitHub](https://github.com/parallelblock/NuVotifier) | [Spigot](https://www.spigotmc.org/resources/nuvotifier.13449/)
+| NuVotifier | Ichbinjoe | [GitHub](https://github.com/nuvotifier/NuVotifier) | [Spigot](https://www.spigotmc.org/resources/nuvotifier.13449/)
 | ObsidianDestroyer | drtshock | [GitHub](https://github.com/drtshock/ObsidianDestroyer) | [Spigot](https://www.spigotmc.org/resources/obsidiandestroyer.1625/)
 | Potato | drtshock | [GitHub](https://github.com/drtshock/Potato) | N/A
 | eZProtector | DoNotSpamPls | [GitHub](https://github.com/DoNotSpamPls/eZProtector) | [Spigot](https://www.spigotmc.org/resources/ezprotector.12663/)
