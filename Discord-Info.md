@@ -16,7 +16,7 @@
 | ObsidianDestroyer | drtshock | [GitHub](https://github.com/drtshock/ObsidianDestroyer) | [Spigot](https://www.spigotmc.org/resources/obsidiandestroyer.1625/)
 | Potato | drtshock | [GitHub](https://github.com/drtshock/Potato) | N/A
 | eZProtector | DoNotSpamPls | [GitHub](https://github.com/DoNotSpamPls/eZProtector) | [Spigot](https://www.spigotmc.org/resources/ezprotector.12663/)
-| Modern LWC | Tsuser1, pop4959 | [GitHub](https://github.com/Tsuser1/Modern-LWC) | [Spigot](https://www.spigotmc.org/resources/modern-lwc-continuation-of-lwc.2162/)
+| LWC Extended | pop4959 | [GitHub](https://github.com/pop4959/LWCX) | [Spigot](https://www.spigotmc.org/resources/lwc-extended.69551/)
 | Guilds | darbyjack | [GitHub](https://github.com/darbyjack/Guilds-Plugin) | [Spigot](https://www.spigotmc.org/resources/guilds-v3-guilds-reborn-is-live.48920/)
 
 #### Get Your Project Added
