@@ -18,6 +18,7 @@
 | eZProtector | DoNotSpamPls | [GitHub](https://github.com/DoNotSpamPls/eZProtector) | [Spigot](https://www.spigotmc.org/resources/ezprotector.12663/)
 | LWC Extended | pop4959 | [GitHub](https://github.com/pop4959/LWCX) | [Spigot](https://www.spigotmc.org/resources/lwc-extended.69551/)
 | Guilds | darbyjack | [GitHub](https://github.com/darbyjack/Guilds-Plugin) | [Spigot](https://www.spigotmc.org/resources/guilds-v3-guilds-reborn-is-live.48920/)
+| PermissionsEx | zml2008 | [GitHub](https://github.com/PEXPlugins/PermissionsEx) | N/A
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#4071 a message.
@@ -37,4 +38,4 @@ If your project meets the following criteria, send Trent#4071 a message.
 | Moderator | Non contributors that moderate the Discord server |
 | Contributor | Has made substantial contributions to 1 or more project |
 | Verified | A known person in the Minecraft community |
-| Patreon | EssentialsX Patreon subscriber <3 |
+| Supporter | EssentialsX Patreon subscriber <3 |
