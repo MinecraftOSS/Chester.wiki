@@ -17,17 +17,17 @@
 | Potato | drtshock | [GitHub](https://github.com/drtshock/Potato) | N/A
 | eZProtector | DoNotSpamPls | [GitHub](https://github.com/DoNotSpamPls/eZProtector) | [Spigot](https://www.spigotmc.org/resources/ezprotector.12663/)
 | LWC Extended | pop4959 | [GitHub](https://github.com/pop4959/LWCX) | [Spigot](https://www.spigotmc.org/resources/lwc-extended.69551/)
-| Guilds | darbyjack | [GitHub](https://github.com/darbyjack/Guilds-Plugin) | [Spigot](https://www.spigotmc.org/resources/guilds-v3-guilds-reborn-is-live.48920/)
 | PermissionsEx | zml2008 | [GitHub](https://github.com/PEXPlugins/PermissionsEx) | N/A
+| Eggs | Egg82 | [GitHub](https://github.com/egg82) | [Spigot](https://www.spigotmc.org/resources/authors/egg82.216167/)
 
 #### Get Your Project Added
-If your project meets the following criteria, send Trent#4071 a message.
+If your project meets the following criteria, send Trent#6666 a message.
 - [x] Open source. Can be behind a paywall like FactionsUUID.
 - [x] Non-trivial project.
 - [x] Has a fair amount of active users/plugin downloads/repository forks/etc.
 
 #### Benefits of having your project here:
-* Part of an active community of OSS developers and users! We grew to 100 users in less than a week and currently have over 4350 users.
+* Part of an active community of OSS developers and users.
 * A `Project Lead` role that makes you stand out and can give contributor to others!
 * Other OSS developers close by that you can harass to help with your project <3
 
