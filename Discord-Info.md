@@ -19,7 +19,7 @@
 | LWC Extended | pop4959 | [GitHub](https://github.com/pop4959/LWCX) | [Spigot](https://www.spigotmc.org/resources/lwc-extended.69551/)
 | PermissionsEx | zml2008 | [GitHub](https://github.com/PEXPlugins/PermissionsEx) | N/A
 | Eggs | Egg82 | [GitHub](https://github.com/egg82) | [Spigot](https://www.spigotmc.org/resources/authors/egg82.216167/)
-| Minigames | Narimm | [Github](https://github.com/AddstarMC/Minigames) | [Spigot] (https://www.spigotmc.org/resources/minigames.19687/)
+| Minigames | Narimm | [Github](https://github.com/AddstarMC/Minigames) | [Spigot](https://www.spigotmc.org/resources/minigames.19687/)
 
 #### Get Your Project Added
 If your project meets the following criteria, send Trent#6666 a message.
